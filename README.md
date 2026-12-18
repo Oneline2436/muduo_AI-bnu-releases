@@ -6,11 +6,13 @@
 
 > **6.3 Astra 回归，重新开始开发**（2026-12-18）
 >
-> 鸦鸦子恢复维护。先把日常聊天、跨轮办事和结果核实做稳，再逐步增加功能。继续使用校内模型。6.3 Astra 是本轮开发主题，Windows 安装包版本为 [1.4.3](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/tag/v1.4.3)。
+> 鸦鸦子恢复维护。先把日常聊天、跨轮办事和结果核实做稳，再逐步增加功能。继续使用校内模型。6.3 Astra 是本轮开发主题，Windows 安装包版本为 [0.4.3 Beta](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/tag/v0.4.3)。
 
 ## [⬇ 点这里下载木铎 BNU（最新版）](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/latest/download/MuduoBNU-Setup.exe)
 
 <a href="https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/latest/download/MuduoBNU-Setup.exe"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85-Windows%2010%2F11-0054a6?style=for-the-badge&logo=windows&logoColor=white" width="420" alt="下载安装包 Windows 10/11"></a>
+
+1.x 为历史版本，切换到 0.x 测试版需手动下载安装。新版只检查 0.x 系列的更新。
 
 文件名 `MuduoBNU-Setup.exe`，始终是最新版，下载后双击安装。
 
