@@ -1,12 +1,8 @@
-# 鸦鸦子 AI 暂停维护公告
+# 6.3 Astra 回归，重新开始开发
 
-2026 年 11 月 18 日
+2026 年 12 月 18 日，木铎 BNU 恢复维护。2026 年 11 月 18 日的暂停维护公告已结束。
 
-由于 Claude 被封禁，鸦鸦子 AI 将暂时停止维护。恢复维护时间待定。
+我们会先改善日常聊天、跨轮办事和校方结果核实。6.3 Astra 是开发主题，木铎继续使用校内模型。
 
-现有源码和安装包继续保留下载。1.4.2 收尾版汇总本机已有的校园助手修复，并随安装包提供这份公告。
-
-暂停期间，学校接口、模型和网络策略变化可能影响现有功能。图书馆预约提交与取消等流程仍有待真机验证，具体进度见源码仓库的交接记录。
-
-- [下载现有安装包](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/latest)
-- [源码仓库](https://github.com/Oneline2436/muduo_AI-bnu)
+- [查看 1.4.3 的变化](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/tag/v1.4.3)
+- [下载最新版 Windows 安装包](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/latest/download/MuduoBNU-Setup.exe)
