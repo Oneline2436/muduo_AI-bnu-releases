@@ -4,5 +4,5 @@
 
 我们会先改善日常聊天、跨轮办事和校方结果核实。6.3 Astra 是开发主题，木铎继续使用校内模型。
 
-- [查看 1.4.3 的变化](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/tag/v1.4.3)
+- [查看 0.4.3 Beta 的变化](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/tag/v0.4.3)
 - [下载最新版 Windows 安装包](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/latest/download/MuduoBNU-Setup.exe)
