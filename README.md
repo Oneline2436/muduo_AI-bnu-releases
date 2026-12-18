@@ -4,9 +4,9 @@
 
 北师大同学自制的校园桌面助手 · Windows 版
 
-> **暂停维护公告（2026-11-18）**
+> **6.3 Astra 回归，重新开始开发**（2026-12-18）
 >
-> 由于 Claude 被封禁，鸦鸦子 AI 将暂时停止维护。现有代码和安装包继续保留下载，恢复维护时间待定。学校接口、模型和网络策略变化可能影响现有功能。
+> 鸦鸦子恢复维护。先把日常聊天、跨轮办事和结果核实做稳，再逐步增加功能。继续使用校内模型。6.3 Astra 是本轮开发主题，Windows 安装包版本为 [1.4.3](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/tag/v1.4.3)。
 
 ## [⬇ 点这里下载木铎 BNU（最新版）](https://github.com/Oneline2436/muduo_AI-bnu-releases/releases/latest/download/MuduoBNU-Setup.exe)
 
